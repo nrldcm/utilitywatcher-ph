@@ -1,0 +1,197 @@
+kind,id,code,name,region,area
+electric,abreco,ABRECO,Abra Electric Cooperative,CAR,Abra
+electric,beneco,BENECO,Benguet Electric Cooperative,CAR,"Benguet, Baguio City"
+electric,ifelco,IFELCO,Ifugao Electric Cooperative,CAR,Ifugao
+electric,kaelco,KAELCO,Kalinga-Apayao Electric Cooperative,CAR,"Kalinga, Apayao"
+electric,mopreco,MOPRECO,Mountain Province Electric Cooperative,CAR,Mountain Province
+electric,inec,INEC,Ilocos Norte Electric Cooperative,Region I,Ilocos Norte
+electric,iseco,ISECO,Ilocos Sur Electric Cooperative,Region I,Ilocos Sur
+electric,luelco,LUELCO,La Union Electric Cooperative,Region I,La Union
+electric,panelco-i,PANELCO I,Pangasinan I Electric Cooperative,Region I,Pangasinan
+electric,cenpelco,CENPELCO,Central Pangasinan Electric Cooperative,Region I,Pangasinan
+electric,panelco-iii,PANELCO III,Pangasinan III Electric Cooperative,Region I,Pangasinan
+electric,batanelco,BATANELCO,Batanes Electric Cooperative,Region II,Batanes
+electric,cagelco-i,CAGELCO I,Cagayan I Electric Cooperative,Region II,Cagayan
+electric,cagelco-ii,CAGELCO II,Cagayan II Electric Cooperative,Region II,Cagayan
+electric,iselco-i,ISELCO I,Isabela I Electric Cooperative,Region II,Isabela
+electric,iselco-ii,ISELCO II,Isabela II Electric Cooperative,Region II,Isabela
+electric,nuvelco,NUVELCO,Nueva Vizcaya Electric Cooperative,Region II,Nueva Vizcaya
+electric,quirelco,QUIRELCO,Quirino Electric Cooperative,Region II,Quirino
+electric,aurelco,AURELCO,Aurora Electric Cooperative,Region III,Aurora
+electric,penelco,PENELCO,Peninsula Electric Cooperative,Region III,Bataan
+electric,neeco-i,NEECO I,Nueva Ecija I Electric Cooperative,Region III,Nueva Ecija
+electric,neeco-ii-a1,NEECO II-A1,Nueva Ecija II Electric Cooperative – Area 1,Region III,Nueva Ecija
+electric,neeco-ii-a2,NEECO II-A2,Nueva Ecija II Electric Cooperative – Area 2,Region III,Nueva Ecija
+electric,sajelco,SAJELCO,San Jose City Electric Cooperative,Region III,Nueva Ecija
+electric,pelco-i,PELCO I,Pampanga I Electric Cooperative,Region III,Pampanga
+electric,pelco-ii,PELCO II,Pampanga II Electric Cooperative,Region III,Pampanga
+electric,pelco-iii,PELCO III,Pampanga III Electric Cooperative,Region III,Pampanga
+electric,presco,PRESCO,Pampanga Rural Electric Service Cooperative,Region III,Pampanga
+electric,tarelco-i,TARELCO I,Tarlac I Electric Cooperative,Region III,Tarlac
+electric,tarelco-ii,TARELCO II,Tarlac II Electric Cooperative,Region III,Tarlac
+electric,zameco-i,ZAMECO I,Zambales I Electric Cooperative,Region III,Zambales
+electric,zameco-ii,ZAMECO II,Zambales II Electric Cooperative,Region III,Zambales
+electric,batelec-i,BATELEC I,Batangas I Electric Cooperative,Region IV-A,Batangas
+electric,batelec-ii,BATELEC II,Batangas II Electric Cooperative,Region IV-A,Batangas
+electric,fleco,FLECO,First Laguna Electric Cooperative,Region IV-A,Laguna
+electric,quezelco-i,QUEZELCO I,Quezon I Electric Cooperative,Region IV-A,Quezon
+electric,quezelco-ii,QUEZELCO II,Quezon II Electric Cooperative,Region IV-A,Quezon
+electric,biselco,BISELCO,Busuanga Island Electric Cooperative,MIMAROPA,Palawan
+electric,lubelco,LUBELCO,Lubang Electric Cooperative,MIMAROPA,Occidental Mindoro
+electric,marelco,MARELCO,Marinduque Electric Cooperative,MIMAROPA,Marinduque
+electric,omeco,OMECO,Occidental Mindoro Electric Cooperative,MIMAROPA,Occidental Mindoro
+electric,ormeco,ORMECO,Oriental Mindoro Electric Cooperative,MIMAROPA,Oriental Mindoro
+electric,paleco,PALECO,Palawan Electric Cooperative,MIMAROPA,Palawan
+electric,romelco,ROMELCO,Romblon Electric Cooperative,MIMAROPA,Romblon
+electric,tielco,TIELCO,Tablas Island Electric Cooperative,MIMAROPA,Romblon
+electric,aleco,ALECO,Albay Electric Cooperative,Region V,Albay
+electric,canoreco,CANORECO,Camarines Norte Electric Cooperative,Region V,Camarines Norte
+electric,casureco-i,CASURECO I,Camarines Sur I Electric Cooperative,Region V,Camarines Sur
+electric,casureco-ii,CASURECO II,Camarines Sur II Electric Cooperative,Region V,Camarines Sur
+electric,casureco-iii,CASURECO III,Camarines Sur III Electric Cooperative,Region V,Camarines Sur
+electric,casureco-iv,CASURECO IV,Camarines Sur IV Electric Cooperative,Region V,Camarines Sur
+electric,ficelco,FICELCO,First Catanduanes Electric Cooperative,Region V,Catanduanes
+electric,maselco,MASELCO,Masbate Electric Cooperative,Region V,Masbate
+electric,soreco-i,SORECO I,Sorsogon I Electric Cooperative,Region V,Sorsogon
+electric,soreco-ii,SORECO II,Sorsogon II Electric Cooperative,Region V,Sorsogon
+electric,tiselco,TISELCO,Ticao Island Electric Cooperative,Region V,Masbate
+electric,akelco,AKELCO,Aklan Electric Cooperative,Region VI,Aklan
+electric,anteco,ANTECO,Antique Electric Cooperative,Region VI,Antique
+electric,capelco,CAPELCO,Capiz Electric Cooperative,Region VI,Capiz
+electric,guimelco,GUIMELCO,Guimaras Electric Cooperative,Region VI,Guimaras
+electric,ileco-i,ILECO I,Iloilo I Electric Cooperative,Region VI,Iloilo
+electric,ileco-ii,ILECO II,Iloilo II Electric Cooperative,Region VI,Iloilo
+electric,ileco-iii,ILECO III,Iloilo III Electric Cooperative,Region VI,Iloilo
+electric,ceneco,CENECO,Central Negros Electric Cooperative,Region VI,Negros Occidental
+electric,noceco,NOCECO,Negros Occidental Electric Cooperative,Region VI,Negros Occidental
+electric,noneco,NONECO,Northern Negros Electric Cooperative,Region VI,Negros Occidental
+electric,banelco,BANELCO,Bantayan Electric Cooperative,Region VII,Cebu
+electric,boheco-i,BOHECO I,Bohol I Electric Cooperative,Region VII,Bohol
+electric,boheco-ii,BOHECO II,Bohol II Electric Cooperative,Region VII,Bohol
+electric,cebeco-i,CEBECO I,Cebu I Electric Cooperative,Region VII,Cebu
+electric,cebeco-ii,CEBECO II,Cebu II Electric Cooperative,Region VII,Cebu
+electric,cebeco-iii,CEBECO III,Cebu III Electric Cooperative,Region VII,Cebu
+electric,celco,CELCO,Camotes Electric Cooperative,Region VII,Cebu
+electric,noreco-i,NORECO I,Negros Oriental I Electric Cooperative,Region VII,Negros Oriental
+electric,noreco-ii,NORECO II,Negros Oriental II Electric Cooperative,Region VII,Negros Oriental
+electric,prosielco,PROSIELCO,Province of Siquijor Electric Cooperative,Region VII,Siquijor
+electric,bileco,BILECO,Biliran Electric Cooperative,Region VIII,Biliran
+electric,dorelco,DORELCO,Don Orestes Romualdez Electric Cooperative,Region VIII,Leyte
+electric,esamelco,ESAMELCO,Eastern Samar Electric Cooperative,Region VIII,Eastern Samar
+electric,leyeco-ii,LEYECO II,Leyte II Electric Cooperative,Region VIII,Leyte
+electric,leyeco-iii,LEYECO III,Leyte III Electric Cooperative,Region VIII,Leyte
+electric,leyeco-iv,LEYECO IV,Leyte IV Electric Cooperative,Region VIII,Leyte
+electric,leyeco-v,LEYECO V,Leyte V Electric Cooperative,Region VIII,Leyte
+electric,norsamelco,NORSAMELCO,Northern Samar Electric Cooperative,Region VIII,Northern Samar
+electric,samelco-i,SAMELCO I,Samar I Electric Cooperative,Region VIII,Samar
+electric,samelco-ii,SAMELCO II,Samar II Electric Cooperative,Region VIII,Samar
+electric,soleco,SOLECO,Southern Leyte Electric Cooperative,Region VIII,Southern Leyte
+electric,zamcelco,ZAMCELCO,Zamboanga City Electric Cooperative,Region IX,Zamboanga City
+electric,zaneco,ZANECO,Zamboanga del Norte Electric Cooperative,Region IX,Zamboanga del Norte
+electric,zamsureco-i,ZAMSURECO I,Zamboanga del Sur I Electric Cooperative,Region IX,Zamboanga del Sur
+electric,zamsureco-ii,ZAMSURECO II,Zamboanga del Sur II Electric Cooperative,Region IX,Zamboanga Sibugay
+electric,buseco,BUSECO,Bukidnon Second Electric Cooperative,Region X,Bukidnon
+electric,camelco,CAMELCO,Camiguin Electric Cooperative,Region X,Camiguin
+electric,fibeco,FIBECO,First Bukidnon Electric Cooperative,Region X,Bukidnon
+electric,laneco,LANECO,Lanao del Norte Electric Cooperative,Region X,Lanao del Norte
+electric,moelci-i,MOELCI I,Misamis Occidental I Electric Cooperative,Region X,Misamis Occidental
+electric,moelci-ii,MOELCI II,Misamis Occidental II Electric Cooperative,Region X,Misamis Occidental
+electric,moresco-i,MORESCO I,Misamis Oriental I Rural Electric Service Cooperative,Region X,Misamis Oriental
+electric,moresco-ii,MORESCO II,Misamis Oriental II Rural Electric Service Cooperative,Region X,Misamis Oriental
+electric,daneco,DANECO,Davao del Norte Electric Cooperative,Region XI,Davao del Norte
+electric,dasureco,DASURECO,Davao del Sur Electric Cooperative,Region XI,Davao del Sur
+electric,doreco,DORECO,Davao Oriental Electric Cooperative,Region XI,Davao Oriental
+electric,nordeco,NORDECO,Northern Davao Electric Cooperative,Region XI,"Davao de Oro, Davao del Norte"
+electric,cotelco,COTELCO,Cotabato Electric Cooperative,Region XII,Cotabato
+electric,socoteco-i,SOCOTECO I,South Cotabato I Electric Cooperative,Region XII,South Cotabato
+electric,socoteco-ii,SOCOTECO II,South Cotabato II Electric Cooperative,Region XII,"South Cotabato, Sarangani, General Santos"
+electric,sukelco,SUKELCO,Sultan Kudarat Electric Cooperative,Region XII,Sultan Kudarat
+electric,aneco,ANECO,Agusan del Norte Electric Cooperative,Caraga,Agusan del Norte
+electric,aselco,ASELCO,Agusan del Sur Electric Cooperative,Caraga,Agusan del Sur
+electric,dielco,DIELCO,Dinagat Island Electric Cooperative,Caraga,Dinagat Islands
+electric,siarelco,SIARELCO,Siargao Electric Cooperative,Caraga,Surigao del Norte
+electric,surneco,SURNECO,Surigao del Norte Electric Cooperative,Caraga,Surigao del Norte
+electric,surseco-i,SURSECO I,Surigao del Sur I Electric Cooperative,Caraga,Surigao del Sur
+electric,surseco-ii,SURSECO II,Surigao del Sur II Electric Cooperative,Caraga,Surigao del Sur
+electric,baselco,BASELCO,Basilan Electric Cooperative,BARMM,Basilan
+electric,caselco,CASELCO,Cagayan de Sulu Electric Cooperative,BARMM,Tawi-Tawi
+electric,cotelco-ppalma,COTELCO-PPALMA,Cotabato Electric Cooperative – PPALMA,BARMM,Cotabato
+electric,lasureco,LASURECO,Lanao del Sur Electric Cooperative,BARMM,Lanao del Sur
+electric,magelco,MAGELCO,Maguindanao Electric Cooperative,BARMM,Maguindanao
+electric,siaselco,SIASELCO,Siasi Electric Cooperative,BARMM,Sulu
+electric,suleco,SULECO,Sulu Electric Cooperative,BARMM,Sulu
+electric,tawelco,TAWELCO,Tawi-Tawi Electric Cooperative,BARMM,Tawi-Tawi
+electric,meralco,MERALCO,Manila Electric Company,NCR,"Metro Manila, Bulacan, Rizal, Cavite, parts of Laguna/Quezon/Pampanga/Batangas"
+electric,aec,AEC,Angeles Electric Corporation,Region III,Angeles City
+electric,cedc,CEDC,Clark Electric Distribution Corporation,Region III,Clark Freeport Zone
+electric,celcor,CELCOR,Cabanatuan Electric Corporation,Region III,Cabanatuan City
+electric,oedc,OEDC,Olongapo Electricity Distribution Company,Region III,Olongapo City
+electric,sez,SEZ,Subic EnerZone Corporation,Region III,Subic Bay Freeport Zone
+electric,sfelapco,SFELAPCO,San Fernando Electric Light and Power Company,Region III,"San Fernando, Pampanga"
+electric,tei,TEI,"Tarlac Electric, Inc.",Region III,Tarlac City
+electric,decorp,DECORP,Dagupan Electric Corporation,Region I,Dagupan City
+electric,fbpc,FBPC,First Bay Power Corporation,Region IV-A,"Bauan, Batangas"
+electric,ieec,IEEC,Ibaan Electric and Engineering Corporation,Region IV-A,"Ibaan, Batangas"
+electric,lez,LEZ,Lima EnerZone Corporation,Region IV-A,"Lima Technology Center, Batangas"
+electric,more,MORE,MORE Electric and Power Corporation,Region VI,Iloilo City
+electric,nepc,NEPC,Negros Electric and Power Corporation,Region VI,Bacolod and nearby (former CENECO area)
+electric,veco,VECO,Visayan Electric Company,Region VII,Metro Cebu
+electric,meco,MECO,Mactan Electric Company,Region VII,"Lapu-Lapu City, Cebu"
+electric,mez,MEZ,Mactan EnerZone Corporation,Region VII,Mactan Economic Zone
+electric,bez,BEZ,Balamban EnerZone Corporation,Region VII,"Balamban, Cebu"
+electric,blci,BLCI,"Bohol Light Company, Inc.",Region VII,Tagbilaran City
+electric,cepalco,CEPALCO,Cagayan Electric Power and Light Company,Region X,Cagayan de Oro City
+electric,ilpi,ILPI,"Iligan Light and Power, Inc.",Region X,Iligan City
+electric,dlpc,DLPC,Davao Light and Power Company,Region XI,"Davao City, Panabo, Carmen, Dujali, Sto. Tomas"
+electric,clpc,CLPC,Cotabato Light and Power Company,Region XII,Cotabato City
+water,tagum-water-district,,Tagum Water District,Region XI,"Tagum City, Davao del Norte"
+water,davao-city-water-district,,Davao City Water District,Region XI,Davao City
+water,panabo-city-water-district,,Panabo City Water District,Region XI,"Panabo City, Davao del Norte"
+water,digos-water-district,,Digos Water District,Region XI,"Digos City, Davao del Sur"
+water,mati-water-district,,Mati Water District,Region XI,"Mati City, Davao Oriental"
+water,nabunturan-water-district,,Nabunturan Water District,Region XI,"Nabunturan, Davao de Oro"
+water,general-santos-city-water-district,,General Santos City Water District,Region XII,General Santos City
+water,koronadal-water-district,,Koronadal Water District,Region XII,"Koronadal City, South Cotabato"
+water,metro-kidapawan-water-district,,Metro Kidapawan Water District,Region XII,"Kidapawan City, Cotabato"
+water,metro-cotabato-water-district,,Metro Cotabato Water District,BARMM,Cotabato City
+water,cagayan-de-oro-city-water-district,,Cagayan de Oro City Water District,Region X,Cagayan de Oro City
+water,valencia-city-water-district,,Valencia City Water District,Region X,"Valencia City, Bukidnon"
+water,malaybalay-city-water-district,,Malaybalay City Water District,Region X,"Malaybalay City, Bukidnon"
+water,misamis-occidental-water-district,,Misamis Occidental Water District,Region X,Misamis Occidental
+water,butuan-city-water-district,,Butuan City Water District,Caraga,Butuan City
+water,surigao-metropolitan-water-district,,Surigao Metropolitan Water District,Caraga,"Surigao City, Surigao del Norte"
+water,zamboanga-city-water-district,,Zamboanga City Water District,Region IX,Zamboanga City
+water,dipolog-city-water-district,,Dipolog City Water District,Region IX,"Dipolog City, Zamboanga del Norte"
+water,pagadian-city-water-district,,Pagadian City Water District,Region IX,"Pagadian City, Zamboanga del Sur"
+water,metropolitan-cebu-water-district,,Metropolitan Cebu Water District,Region VII,Metro Cebu
+water,dumaguete-city-water-district,,Dumaguete City Water District,Region VII,"Dumaguete City, Negros Oriental"
+water,leyte-metropolitan-water-district,,Leyte Metropolitan Water District,Region VIII,"Tacloban City, Leyte"
+water,metro-iloilo-water-district,,Metro Iloilo Water District,Region VI,Metro Iloilo
+water,bacolod-city-water-district,,Bacolod City Water District,Region VI,Bacolod City
+water,metro-roxas-water-district,,Metro Roxas Water District,Region VI,"Roxas City, Capiz"
+water,metro-kalibo-water-district,,Metro Kalibo Water District,Region VI,"Kalibo, Aklan"
+water,metropolitan-naga-water-district,,Metropolitan Naga Water District,Region V,"Naga City, Camarines Sur"
+water,legazpi-city-water-district,,Legazpi City Water District,Region V,"Legazpi City, Albay"
+water,sorsogon-city-water-district,,Sorsogon City Water District,Region V,"Sorsogon City, Sorsogon"
+water,camarines-norte-water-district,,Camarines Norte Water District,Region V,Camarines Norte
+water,puerto-princesa-city-water-district,,Puerto Princesa City Water District,MIMAROPA,"Puerto Princesa City, Palawan"
+water,calapan-water-district,,Calapan Water District,MIMAROPA,"Calapan City, Oriental Mindoro"
+water,batangas-city-water-district,,Batangas City Water District,Region IV-A,Batangas City
+water,lipa-city-water-district,,Lipa City Water District,Region IV-A,"Lipa City, Batangas"
+water,dasmarinas-water-district,,Dasmariñas Water District,Region IV-A,"Dasmariñas City, Cavite"
+water,general-trias-water-district,,General Trias Water District,Region IV-A,"General Trias City, Cavite"
+water,calamba-water-district,,Calamba Water District,Region IV-A,"Calamba City, Laguna"
+water,san-pablo-city-water-district,,San Pablo City Water District,Region IV-A,"San Pablo City, Laguna"
+water,angeles-city-water-district,,Angeles City Water District,Region III,"Angeles City, Pampanga"
+water,cabanatuan-city-water-district,,Cabanatuan City Water District,Region III,"Cabanatuan City, Nueva Ecija"
+water,tarlac-city-water-district,,Tarlac City Water District,Region III,"Tarlac City, Tarlac"
+water,malolos-city-water-district,,Malolos City Water District,Region III,"Malolos City, Bulacan"
+water,dagupan-city-water-district,,Dagupan City Water District,Region I,"Dagupan City, Pangasinan"
+water,metro-san-fernando-water-district,,Metro San Fernando Water District,Region I,"San Fernando City, La Union"
+water,ilocos-norte-water-district,,Ilocos Norte Water District,Region I,"Laoag City, Ilocos Norte"
+water,metropolitan-tuguegarao-water-district,,Metropolitan Tuguegarao Water District,Region II,"Tuguegarao City, Cagayan"
+water,santiago-city-water-district,,Santiago City Water District,Region II,"Santiago City, Isabela"
+water,baguio-water-district,,Baguio Water District,CAR,Baguio City
+water,la-trinidad-water-district,,La Trinidad Water District,CAR,"La Trinidad, Benguet"
+water,maynilad-water-services,,Maynilad Water Services,NCR,"West Zone, Metro Manila"
+water,manila-water-company,,Manila Water Company,NCR,"East Zone, Metro Manila"
